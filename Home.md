@@ -22,7 +22,7 @@ en caso de que no se hayan introducido se configura el puerto 5000 y el root del
 Luego llama al método `loop` de `main.c` que se encarga de inicializar el servidor en el puerto especificado y de la creación de los hilos, 
 que manejan las peticiones a través del método `handle_client` de `server`.
 
-#### Mensaje de solicitud
+### Mensaje de solicitud
 
 El mensaje de solicitud tiene el siguiente formato:
 
@@ -38,7 +38,7 @@ Donde:
 - `<version>`: es la versión del protocolo, solo aceptamos HTTP/1.1.
 - `<headers>`: son los headers de la solicitud.
 
-#### Manejo de la Solicitud
+### Manejo de la Solicitud
 Cuando se recibe una solicitud en el método handle_client se analiza que el método sea GET, además se revisa que la url no esté vacía, 
 en caso de que no se cumpla alguna de estas condiciones se envía una respuesta con código de estado `400 Bad Request`.
 Si se cumple con las condiciones se analiza si el path es un archivo o un directorio, en caso de que sea un archivo se llama al método `send_file` de `server.c`,
