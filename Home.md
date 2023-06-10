@@ -1,6 +1,6 @@
-- [Anabel Benítez González] (https://github.com/anabel02)
-- [Raudel Alejandro Gómez Molina] (https://github.com/raudel25)
-- [Anthuán Montes de Oca] (https://github.com/Nuebe29)
+- <a href="https://github.com/anabel02">Anabel Benítez González</a>
+- <a href="https://github.com/raudel25">Raudel Alejandro Gómez Molina</a>
+- <a href="https://github.com/Nuebe29">Anthuán Montes de Oca</a>
 
 Este proyecto tiene como objetivo implementar un pequeño servidor web que permita la transferencia de archivos desde un servidor a un cliente.
 Al ejecutarlo se le puede especificar el puerto y el root del servidor, de lo contrario se configura el puerto 5000 y el root del sistema.
